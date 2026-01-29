@@ -67,5 +67,3 @@ err := cmd.Run()
 ## Deliverables
 - Git repo with code
 - README with setup instructions and example curl commands
-
-**Time estimate:** 3-4 hours
